@@ -2,9 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,45:062e18,100:00ff88&height=180&section=header&text=root@q4xy&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Developer%20%C2%B7%20IoT%20%C2%B7%20Robotics%20%C2%B7%20Full-Stack&descColor=00ff88&descAlignY=60&animation=fadeIn" width="100%"/>
 
-<a href="https://q4xy7.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF88&center=true&vCenter=true&width=680&lines=Hey%2C+I'm+Saravanan+%F0%9F%91%8B;16-Year-Old+Developer+%26+IoT+Tinkerer;Creator+of+SPARK+Messaging+App;National-Level+Hackathon+Participant;Robotics+%2B+Web+%2B+App+%2B+Minecraft+Dev" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF88&center=true&vCenter=true&width=680&lines=Hey%2C+I'm+Saravanan+%F0%9F%91%8B;16-Year-Old+Developer+%26+IoT+Tinkerer;National-Level+Hackathon+Participant;Robotics+%2B+Web+%2B+App+%2B+Minecraft+Dev" alt="Typing SVG" />
 
 <br/>
 
@@ -19,28 +17,9 @@
 
 ## `> whoami`
 
-I'm **Saravanan** (He/Him), a Grade 11 student at **AIPS** who enjoys turning ideas into real, working systems. I started out with robotics and microcontrollers, then moved into software, web development, AI, and cloud-native apps — I like building, experimenting, breaking things apart, and understanding how they work, from hardware prototypes to production web apps.
+I'm **Saravanan** (He/Him), a Grade 11 student at **AIPS** who enjoys turning ideas into real, working systems. I started out with robotics and microcontrollers, then moved into software, web development, AI, and cloud-native apps — I like building, experimenting, breaking things apart, and understanding how they work, from hardware prototypes to full-stack web apps.
 
-I use **Codemagic** to deploy my builds, ship cloud projects on **Vercel & Firebase**, and I've been a **Minecraft professional developer** for a while now — turning ideas into playable frontends and full builds. I'm passionate about learning by doing, solving real-world problems, and exploring new technologies.
-
-<br>
-
-## `> featured_project`
-
-<table>
-<tr>
-<td>
-
-### ⚡ [SPARK — Real-Time Messaging App](https://spark--app.vercel.app)
-A high-performance, cloud-native messaging app with a dark **obsidian** aesthetic, built for speed and privacy.
-
-* **Stack:** `React` · `Vite` · `Tailwind CSS` · `Firebase Auth & Firestore` · `Backblaze B2` · `Vercel`
-* **Highlights:** Real-time Firestore user search & messaging, WhatsApp-style media upload composer, production security rules, and end-to-end encrypted branding.
-* **Links:** [Live App](https://spark--app.vercel.app) · [Source Code](https://github.com/q4xy/spark)
-
-</td>
-</tr>
-</table>
+I've built real-time messaging apps with cloud backends, responsive dark-themed web interfaces, and deployed apps using **Codemagic**, **Vercel**, and **Firebase**. I've also been a **Minecraft professional developer** for a while now — turning ideas into playable frontends and full builds. I'm passionate about learning by doing, solving real-world problems, and exploring new technologies.
 
 <br>
 
@@ -98,11 +77,10 @@ A high-performance, cloud-native messaging app with a dark **obsidian** aestheti
 
 | Area | Focus |
 |---|---|
-| ⚡ **SPARK** | Cloud-native real-time messaging app (`React` + `Firebase` + `B2`) |
-| 💻 **Web Dev** | Responsive web projects, dark/obsidian UIs, and clean frontends |
-| 📱 **App Dev** | Building apps and shipping them via **Codemagic CI/CD** |
+| 💻 **Web Dev** | Responsive web projects, real-time apps, and clean dark-themed UIs |
+| 📱 **App Dev** | Building apps and deploying them via **Codemagic CI/CD** |
+| ☁️ **Cloud** | Working with **Firebase**, **Vercel**, and serverless cloud architectures |
 | ⛏️ **MC Dev** | Minecraft-inspired frontends and custom playable web builds |
-| 🌐 **Portfolio** | Live now at **[q4xy7.vercel.app](https://q4xy7.vercel.app)** |
 
 <br>
 
@@ -134,7 +112,6 @@ A high-performance, cloud-native messaging app with a dark **obsidian** aestheti
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-q4xy7.vercel.app-00ff88?style=for-the-badge&logo=vercel&logoColor=00ff88&labelColor=000000)](https://q4xy7.vercel.app)
-[![SPARK](https://img.shields.io/badge/SPARK-Live_App-00ff88?style=for-the-badge&logo=firebase&logoColor=00ff88&labelColor=000000)](https://spark--app.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-q4xy-00ff88?style=for-the-badge&logo=github&logoColor=00ff88&labelColor=000000)](https://github.com/q4xy)
 [![guns.lol](https://img.shields.io/badge/guns.lol-q4xy-00ff88?style=for-the-badge&logo=googlechrome&logoColor=00ff88&labelColor=000000)](https://guns.lol/q4xy)
 
